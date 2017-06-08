@@ -5,6 +5,7 @@ Telnet to your camera, using [putty.exe](http://www.putty.org/) or other client.
 **once in Telnet**
 
 #cd /tmp/hd1/test/scripts/
+
 #./copy_to_ftp.sh
 
 **to view the processes**
